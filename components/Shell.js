@@ -1,0 +1,2 @@
+import Navbar from "./Navbar";import Footer from "./Footer";
+export default function Shell({children}){return <><Navbar/>{children}<a className="whatsapp" href="https://wa.me/919380890382" target="_blank">◔</a><Footer/></>}
